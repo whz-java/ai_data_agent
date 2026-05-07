@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python app.py)",
+      "Bash(python -c \"import pandas; print\\('pandas ok'\\)\")",
+      "Bash(python -c \"import agents; print\\('agents ok'\\)\")",
+      "Bash(where python *)"
+    ]
+  }
+}
